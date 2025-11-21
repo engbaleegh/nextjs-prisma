@@ -1,5 +1,5 @@
 import prisma from "@/app/lib/prisma";
-import { NextResponse } from "next/server";
+import { NextResponse, NextRequest } from "next/server";
 
 export const runtime = "nodejs";
 
@@ -14,7 +14,7 @@ export async function GET() {
   });
 }
 
-export async function POST(req: Request) {
+export async function POST(req: NextRequest) {
   try {
     const { name, age, images } = await req.json();
     const user = await prisma.user.create({

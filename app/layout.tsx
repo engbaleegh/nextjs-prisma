@@ -1,15 +1,14 @@
-import type { Metadata } from "next";
+// import type { Metadata } from "next";
 
-// @ts-expect-error: Could not find module or type declarations for side-effect import of './globals.css'.
 import "./globals.css";
-import { Roboto } from "next/font/google";
+// import { Roboto } from "next/font/google";
 import { Header } from "./_component/Header";
 
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  preload: true,
-});
+// const roboto = Roboto({
+//   subsets: ["latin"],
+//   weight: ["400", "500", "700"],
+//   preload: true,
+// });
 
 // export const metadata: Metadata = {
 //   title: "Create Next App",
@@ -23,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={roboto.className}>
+      <body>
         <Header />
         {children}
       </body>
